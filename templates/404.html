@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>404 - Not Found</title>
+  <style>
+    :root {
+      --bg: #f6f4ff;
+      --surface: #ffffff;
+      --border: #e6dfff;
+      --text-primary: #1f1a36;
+      --text-secondary: #685f85;
+      --accent: #8b5cf6;
+      --accent-soft: #ede9fe;
+      --accent-hover: #7c3aed;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+        Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      background-image: radial-gradient(
+        ellipse 80% 50% at 50% 0%,
+        rgba(196, 181, 253, 0.35),
+        transparent 70%
+      );
+      color: var(--text-primary);
+    }
+
+    .card {
+      width: 100%;
+      max-width: 480px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 40px 32px;
+      text-align: center;
+      box-shadow: 0 14px 36px -12px rgba(124, 58, 237, 0.14);
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent-hover);
+      font-size: 0.85rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      margin-bottom: 18px;
+    }
+
+    .code {
+      font-size: 4rem;
+      font-weight: 700;
+      line-height: 1;
+      letter-spacing: -0.04em;
+      color: var(--accent);
+      margin-bottom: 14px;
+    }
+
+    h1 {
+      font-size: 1.35rem;
+      font-weight: 600;
+      margin-bottom: 10px;
+    }
+
+    p {
+      font-size: 0.95rem;
+      line-height: 1.6;
+      color: var(--text-secondary);
+      margin-bottom: 24px;
+    }
+
+    .examples {
+      background: #faf8ff;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px 16px;
+      text-align: left;
+      font-size: 0.85rem;
+      color: var(--text-secondary);
+      margin-bottom: 24px;
+    }
+
+    .examples strong {
+      display: block;
+      color: var(--text-primary);
+      margin-bottom: 6px;
+    }
+
+    .examples code {
+      display: inline-block;
+      background: var(--accent-soft);
+      color: var(--accent-hover);
+      padding: 2px 7px;
+      border-radius: 6px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.82rem;
+    }
+
+    .actions {
+      display: flex;
+      gap: 10px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    a.btn {
+      text-decoration: none;
+      padding: 10px 18px;
+      border-radius: 10px;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: background-color 150ms ease, transform 120ms ease;
+    }
+
+    a.btn-primary {
+      background: var(--accent);
+      color: #ffffff;
+    }
+
+    a.btn-primary:hover {
+      background: var(--accent-hover);
+    }
+
+    a.btn-secondary {
+      background: var(--accent-soft);
+      color: var(--accent-hover);
+    }
+
+    a.btn-secondary:hover {
+      background: #e4d9ff;
+    }
+  </style>
+</head>
+<body>
+  <main class="card" role="main">
+    <span class="badge">ERROR 404</span>
+    <div class="code">404</div>
+    <h1>404 - Not Found</h1>
+    <p>Invalid input or page does not exist. Only non-negative integers (0 and above) are accepted for base conversion.</p>
+
+    <div class="examples">
+      <strong>Try a valid endpoint:</strong>
+      <div>Health check: <code>/health</code></div>
+      <div style="margin-top: 6px;">Convert example: <code>/convert?num=42</code></div>
+    </div>
+
+    <div class="actions">
+      <a class="btn btn-primary" href="/convert?num=42">Try /convert?num=42</a>
+      <a class="btn btn-secondary" href="/health">Check /health</a>
+    </div>
+  </main>
+</body>
+</html>
